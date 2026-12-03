@@ -1,7 +1,10 @@
 # Swiss Pillar 3a (Säule 3a / 3e pilier) Cantonal & Municipal Tax Benchmark — 2026
 
+[![DOI](https://zenodo.org/badge/github/1481737113.svg)](https://doi.org/10.5281/zenodo.24772499)
+
 Open, machine-readable benchmark dataset covering **all 26 Swiss cantons** and **69 Swiss municipalities** under the **2026 BVV 3 / OPP 3 Pillar 3a retroactive buy-in (Einkauf) reform**.
 
+- **DOI (Zenodo Archive)**: [10.5281/zenodo.24772499](https://doi.org/10.5281/zenodo.24772499)
 - **Interactive Calculator (DE / FR / EN)**: [https://3acalc.ch/](https://3acalc.ch/)
 - **Open Data Hub & Methodology**: [https://3acalc.ch/daten/](https://3acalc.ch/daten/)
 - **26 Cantons Comparison**: [https://3acalc.ch/vergleich/](https://3acalc.ch/vergleich/)

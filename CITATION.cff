@@ -2,7 +2,8 @@ cff-version: 1.2.0
 message: "If you use this dataset, please cite it as below."
 type: dataset
 title: "Swiss Pillar 3a (Säule 3a) Cantonal & Municipal Tax Benchmark Dataset (2026)"
-version: "2026.1"
+version: "2026.1.2"
+doi: "10.5281/zenodo.24772499"
 date-released: "2026-12-03"
 license: CC-BY-4.0
 url: "https://3acalc.ch/daten/"
